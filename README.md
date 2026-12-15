@@ -5,5 +5,4 @@
 
 ### SITES GERAL
 <a href="https://vitoriasousagomes.github.io/html-css/projetos/page/index.html"> Acesso ao projeto <strong>Blog</strong> </a> <br>
-<a href="https://vitoriasousagomes.github.io//modulo%2002/css/jogo/index.html"> Acesso ao projeto <strong>Blog</strong> </a> <br>
 
