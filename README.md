@@ -1,6 +1,7 @@
 
 <h1>MEU JOGO </h1>
 <a href="https://vitoriasousagomes.github.io/PlayNest/MindMatch/mindmatch.html"> Acesso ao projeto <strong>MindMatch</strong> </a>
+<a href="https://vitoriasousagomes.github.io/PlayNest/Jogo-da-Velha/jogodavelha.html"> Acesso ao projeto <strong>Jogo da velha</strong> </a>
 
 
 
